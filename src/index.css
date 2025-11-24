@@ -1,0 +1,46 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&family=Scheherazade+New:wght@400;500;600;700&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+
+  --main-font: "Poppins", sans-serif;
+  --accent-font: "Roboto", sans-serif;
+  --decor-font: "Scheherazade New", serif;
+}
+
+body {
+  display: flex;
+  justify-content: center;
+
+  font-family: var(--main-font);
+  line-height: 1.5;
+  color: rgba(255, 255, 255, 0.984);
+
+  background-image: url(./assets/quiz-background.jpg);
+  background-repeat: repeat;
+  background-size: cover;
+  background-position: 0 -130px;
+  user-select: none;
+}
+
+/* @media (prefers-color-scheme: light) {
+  :root {
+    color: #213547;
+    background-color: #ffffff;
+  }
+  a:hover {
+    color: #747bff;
+  }
+  button {
+    background-color: #f9f9f9;
+  }
+} */

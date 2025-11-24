@@ -1,0 +1,67 @@
+body {
+  height: auto;
+}
+
+.result {
+  width: 800px;
+
+  margin: 50px 0 50px;
+  padding: 70px 100px;
+
+  background-color: rgb(16, 0, 137);
+  border: 15px solid rgb(27, 2, 218);
+}
+
+.results-header {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-bottom: 50px;
+}
+
+.results-header > img {
+  width: 150px;
+  margin-bottom: 10px;
+}
+
+.results-list {
+  margin-bottom: 50px;
+}
+
+.results-list li {
+  display: flex;
+}
+
+li.right-answer {
+  color: rgb(58, 255, 47);
+}
+
+li.wrong-answer {
+  color: rgb(255, 73, 73);
+}
+
+li.right-answer span {
+  flex-basis: 50%;
+}
+li.wrong-answer span {
+  flex-basis: 40%;
+}
+
+.does-not-answered {
+  text-decoration: line-through;
+}
+
+.correct-answer-label {
+  color: rgb(199, 199, 199);
+}
+
+.actual-correct-answer {
+  color: rgb(58, 255, 47);
+}
+
+.love {
+  text-align: center;
+  color: rgb(255, 255, 255);
+  margin-bottom: 15px;
+  background-color: rgba(0, 0, 0, 0.612);
+}

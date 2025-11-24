@@ -1,0 +1,23 @@
+.action-btn {
+  background-color: #010c88;
+  color: inherit;
+  border-radius: 100px;
+  border: none;
+  outline: none;
+  padding: 10px 20px;
+  font-size: 17px;
+  cursor: pointer;
+  transition: 0.3s;
+  box-shadow: 1px 1px 10px rgba(0, 0, 0, 0.098);
+  font-family: var(--assent-color);
+}
+
+.action-btn:hover {
+  background-color: #4b5affcb;
+}
+
+.action-btn:active {
+  background-color: #4b5affa1;
+  transition: 0.1s;
+  scale: 0.9;
+}

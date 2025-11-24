@@ -1,0 +1,22 @@
+progress {
+  width: 100%;
+  height: 10px;
+  border-radius: 20px;
+  margin: 10px 0;
+}
+
+progress::-webkit-progress-bar {
+  background-color: white;
+}
+
+progress::-webkit-progress-value {
+  background-color: #010c88b5;
+}
+
+progress.correct-answer::-webkit-progress-value {
+  background-color: #59a84b;
+}
+
+progress.wrong-answer::-webkit-progress-value {
+  background-color: #ca5952;
+}
